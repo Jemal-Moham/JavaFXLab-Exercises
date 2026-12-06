@@ -1,23 +1,19 @@
-# JavaFX Lab
+# JavaFX Lab Exercises
 
-A collection of JavaFX practice exercises and experiments using Java.
+A collection of JavaFX practice programs and experiments.
 
-## Topics Covered
-
+## Topics
 - JavaFX Basics
 - Layouts and Containers
 - Buttons and Events
-- TextFields and Labels
+- Labels and TextFields
 - CheckBox and RadioButton
-- TilePane
-- UI Controls
+- TilePane Experiments
 
 ## Technologies
-
 - Java
 - JavaFX
 - NetBeans IDE
 
 ## Author
-
 Jemal Mohammed
